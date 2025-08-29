@@ -1,0 +1,36 @@
+body{
+    margin: 20px;
+    font-family: "Libertinus Sans", sans-serif;
+    color: #04213Dff;
+
+}
+
+
+.card{
+  
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    background-color: #e9d9c1;
+    width: 400px;
+    margin: 0 auto;
+    text-align: center;
+    border-bottom: 3px solid #4E4B3Eff;
+    border-left:  3px solid #4E4B3Eff;
+}
+
+.personal-info{
+    border-top: 3px solid #4E4B3Eff;
+    border-right:  3px solid #4E4B3Eff;
+    padding-right: 20px;
+}
+
+
+p{
+    font-size: 1.3em;
+}
+
+.rh-pic{
+    width: 150px;
+    border-radius: 15%;  
+}
